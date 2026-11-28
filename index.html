@@ -383,7 +383,7 @@
       <article class="proj reveal" data-group="projects" data-cat="ml">
         <div class="proj-top"><span class="num">04</span><span class="meta">Course project · CUET IT Business Incubator</span></div>
         <h3>Entity-level sentiment analysis of tweets</h3>
-        <p>Classifies how tweets feel about a named entity (positive, negative or neutral). Text cleaning with NLTK, TF-IDF features, and four tuned classifiers compared side by side.</p>
+        <p>Classifies how tweets feel about a named entity (positive, negative, neutral or irrelevant), using NLTK text cleaning, TF-IDF features and four classifiers compared side by side. I also found that 59% of the validation tweets appear in the training data, so the top scores overstate real accuracy.</p>
         <div class="metric"><b>4</b><span>models compared: SVM, decision tree, random forest, naive Bayes</span></div>
         <div class="proj-links"><a href="https://github.com/1804091Sadia/NLP-Assessment">Code ↗</a></div>
         <div class="chips"><span>NLP</span><span>TF-IDF</span><span>NLTK</span><span>scikit-learn</span></div>
@@ -392,7 +392,7 @@
       <article class="proj reveal" data-group="projects" data-cat="ml">
         <div class="proj-top"><span class="num">05</span><span class="meta">Deep learning project</span></div>
         <h3>Flower recognition with CNNs</h3>
-        <p>Five-class image classifier on about 4,200 photos. I compared a custom CNN with transfer learning from MobileNetV2, using data augmentation and a <code>tf.data</code> pipeline.</p>
+        <p>Five-class image classifier on 3,670 photos, using transfer learning from MobileNetV2 with data augmentation and a <code>tf.data</code> pipeline.</p>
         <div class="metric"><b>89.1%</b><span>validation accuracy (MobileNetV2)</span></div>
         <div class="proj-links"><a href="https://github.com/1804091Sadia/Flower-Recognition-New">Code ↗</a></div>
         <div class="chips"><span>TensorFlow</span><span>Keras</span><span>transfer learning</span></div>
@@ -401,7 +401,8 @@
       <article class="proj reveal" data-group="projects" data-cat="ml">
         <div class="proj-top"><span class="num">06</span><span class="meta">Course project</span></div>
         <h3>Laptop price analysis &amp; prediction</h3>
-        <p>Exploratory analysis of what drives laptop prices (brand, CPU, RAM, storage, screen), then machine-learning models to predict price and laptop type.</p>
+        <p>Exploratory analysis of what drives the prices of 1,275 laptops (brand, CPU, RAM, storage, screen), then machine-learning models to predict price and laptop type. RAM is the strongest single price factor.</p>
+        <div class="metric"><b>R² 0.79</b><span>price prediction, random forest (test set)</span></div>
         <div class="proj-links"><a href="https://github.com/1804091Sadia/Machine-Learning-Project">Code ↗</a></div>
         <div class="chips"><span>Pandas</span><span>feature engineering</span><span>scikit-learn</span></div>
       </article>
